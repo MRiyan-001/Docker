@@ -1,0 +1,1 @@
+Hello from Level 2 of containerization — this message is from a text file!
